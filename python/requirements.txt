@@ -1,0 +1,5 @@
+# quickfix-py ships prebuilt wheels (CPython 3.11-3.14, manylinux x86_64/aarch64,
+# macOS arm64) and imports as `quickfix`, so no C++ compiler or Python headers are
+# needed. If you are on a Python/platform with no prebuilt wheel, install the
+# source package `quickfix` instead (that build needs a C++ toolchain + python-dev).
+quickfix-py

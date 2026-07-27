@@ -1,0 +1,23 @@
+{
+  "host": "fix-tky.selinicapital.ae",
+  "sender": "YOUR_SENDER_COMP_ID",
+  "secret": {
+    "api_key": "YOUR_API_KEY",
+    "hmac_secret": "YOUR_HMAC_SECRET"
+  },
+  "md": {
+    "port": "9001",
+    "target": "SELINIMD",
+    "symbol": "BASE/QUOTE",
+    "depth": 0
+  },
+  "oe": {
+    "port": "9001",
+    "target": "SELINIOM"
+  },
+  "dropcopy": {
+    "host": "dropcopy-tky.selinicapital.ae",
+    "port": "9080",
+    "target": "SELINIDC"
+  }
+}

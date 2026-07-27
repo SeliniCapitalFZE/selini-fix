@@ -1,0 +1,14 @@
+# build artifacts
+build/
+bin/
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# secrets — never commit
+config.json
+
+# local tooling
+.claude/
